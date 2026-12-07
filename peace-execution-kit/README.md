@@ -4,9 +4,10 @@ This kit is designed for immediate action without depending on external reports 
 
 ## Quick start (15 minutes)
 
+Run these commands from the root of the creative archive checkout.
+
 ```bash
-cd peace_execution_kit
-bash scripts/start_tonight.sh
+(cd peace-execution-kit && bash scripts/start_tonight.sh)
 ```
 
 Then follow:
@@ -37,19 +38,19 @@ Then follow:
 ## Run the simulation lab
 
 ```bash
-cd peace_execution_kit
-bash scripts/run_sim_lab.sh
+bash peace-execution-kit/scripts/run_sim_lab.sh
 ```
 
 Then open:
 - `http://localhost:8080/sim-lab/atoms/`
 - `http://localhost:8080/sim-lab/engine/`
 
+The 3D viewers require WebGL 2 and an internet connection to load their pinned Three.js modules. The hydrogen replay linked from the atom viewer uses Canvas 2D instead.
+
 ## Run full integrated site
 
 ```bash
-cd peace_execution_kit
-bash scripts/run_site.sh
+bash peace-execution-kit/scripts/run_site.sh
 ```
 
 Then open:
